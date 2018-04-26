@@ -1,0 +1,1 @@
+The board at the lowest level is represented as a linear list(array) of size 64. Each array position can store a chess piece. A board 
